@@ -1,0 +1,9 @@
+# Temporary / OS / Tooling files
+.playwright-mcp/
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db
+
+# File panduan kerja lokal (tidak perlu ikut terpublikasi ke GitHub Pages)
+panduan_proyek_sig_web_lengkap.md

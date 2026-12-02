@@ -1,0 +1,127 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1040 620" width="1040" height="620" role="img" aria-label="Perbandingan Error Posisi per Strata &amp; Skor Audit Kualitas 7 Dimensi — Kota Medan">
+  <title>Perbandingan Error Posisi per Strata &amp; Skor Audit Kualitas 7 Dimensi — Kota Medan</title>
+  <defs>
+    <style>
+      text { font-family: "Segoe UI", system-ui, -apple-system, sans-serif; }
+    </style>
+  </defs>
+  <rect x="0" y="0" width="1040" height="620" rx="12" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="32" y="40" font-size="19.5" font-weight="700" fill="#0f172a">Perbandingan Error Posisi per Strata &amp; Audit Kualitas 7 Dimensi</text>
+  <text x="32" y="63" font-size="12.8" fill="#475569">Kiri: RMSE 2D, CE90 &amp; Max Error 2D per Strata vs Batas Toleransi 2,50 m | Kanan: Skor Audit Berbobot = 97,03/100 (Sangat Baik)</text>
+  <rect x="32" y="86" width="515" height="496" rx="10" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.1"/>
+  <text x="50" y="114" font-size="14" font-weight="700" fill="#0f172a">A. Sebaran Error Posisi per Strata Wilayah (meter)</text>
+  <rect x="50" y="128" width="12" height="12" rx="2" fill="#0284c7"/>
+  <text x="67" y="138" font-size="11" fill="#334155">RMSE 2D</text>
+  <rect x="146" y="128" width="12" height="12" rx="2" fill="#4f46e5"/>
+  <text x="163" y="138" font-size="11" fill="#334155">CE90</text>
+  <rect x="242" y="128" width="12" height="12" rx="2" fill="#f59e0b"/>
+  <text x="259" y="138" font-size="11" fill="#334155">Max Error 2D</text>
+  <line x1="338" y1="134" x2="356" y2="134" stroke="#dc2626" stroke-width="2" stroke-dasharray="5 3"/>
+  <text x="361" y="138" font-size="11" font-weight="600" fill="#b91c1c">Toleransi 2,50 m</text>
+  <line x1="86" y1="502.0" x2="527" y2="502.0" stroke="#64748b" stroke-width="1.2"/>
+  <text x="78" y="506.0" text-anchor="end" font-size="11" fill="#475569">0,0</text>
+  <line x1="86" y1="445.3" x2="527" y2="445.3" stroke="#e2e8f0" stroke-width="0.9"/>
+  <text x="78" y="449.3" text-anchor="end" font-size="11" fill="#475569">0,5</text>
+  <line x1="86" y1="388.7" x2="527" y2="388.7" stroke="#e2e8f0" stroke-width="0.9"/>
+  <text x="78" y="392.7" text-anchor="end" font-size="11" fill="#475569">1,0</text>
+  <line x1="86" y1="332.0" x2="527" y2="332.0" stroke="#e2e8f0" stroke-width="0.9"/>
+  <text x="78" y="336.0" text-anchor="end" font-size="11" fill="#475569">1,5</text>
+  <line x1="86" y1="275.3" x2="527" y2="275.3" stroke="#e2e8f0" stroke-width="0.9"/>
+  <text x="78" y="279.3" text-anchor="end" font-size="11" fill="#475569">2,0</text>
+  <line x1="86" y1="218.7" x2="527" y2="218.7" stroke="#e2e8f0" stroke-width="0.9"/>
+  <text x="78" y="222.7" text-anchor="end" font-size="11" fill="#475569">2,5</text>
+  <line x1="86" y1="162.0" x2="527" y2="162.0" stroke="#e2e8f0" stroke-width="0.9"/>
+  <text x="78" y="166.0" text-anchor="end" font-size="11" fill="#475569">3,0</text>
+  <text x="48" y="332.0" text-anchor="middle" font-size="11.5" font-weight="600" fill="#334155" transform="rotate(-90 48 332.0)">Besar Error (meter)</text>
+  <rect x="97.1" y="371.9" width="26" height="130.1" fill="#0284c7" rx="3"/>
+  <text x="110.1" y="366.9" text-anchor="middle" font-size="9.5" font-weight="700" fill="#1e293b">1,15</text>
+  <rect x="128.1" y="304.7" width="26" height="197.3" fill="#4f46e5" rx="3"/>
+  <text x="141.1" y="299.7" text-anchor="middle" font-size="9.5" font-weight="700" fill="#1e293b">1,74</text>
+  <rect x="159.1" y="301.9" width="26" height="200.1" fill="#f59e0b" rx="3"/>
+  <text x="172.1" y="296.9" text-anchor="middle" font-size="9.5" font-weight="700" fill="#1e293b">1,77</text>
+  <text x="141.1" y="521" text-anchor="middle" font-size="11" font-weight="700" fill="#0f172a">Medan</text>
+  <text x="141.1" y="536" text-anchor="middle" font-size="11" font-weight="600" fill="#334155">Pusat</text>
+  <text x="141.1" y="551" text-anchor="middle" font-size="9.8" fill="#64748b">n=15 | &gt;2,5m: 0</text>
+  <rect x="207.4" y="318.5" width="26" height="183.5" fill="#0284c7" rx="3"/>
+  <text x="220.4" y="313.5" text-anchor="middle" font-size="9.5" font-weight="700" fill="#1e293b">1,62</text>
+  <rect x="238.4" y="223.5" width="26" height="278.5" fill="#4f46e5" rx="3"/>
+  <text x="251.4" y="218.5" text-anchor="middle" font-size="9.5" font-weight="700" fill="#1e293b">2,46</text>
+  <rect x="269.4" y="205.8" width="26" height="296.2" fill="#dc2626" rx="3"/>
+  <text x="282.4" y="200.8" text-anchor="middle" font-size="9.5" font-weight="700" fill="#1e293b">2,61</text>
+  <text x="251.4" y="521" text-anchor="middle" font-size="11" font-weight="700" fill="#0f172a">Medan</text>
+  <text x="251.4" y="536" text-anchor="middle" font-size="11" font-weight="600" fill="#334155">Utara</text>
+  <text x="251.4" y="551" text-anchor="middle" font-size="9.8" fill="#64748b">n=15 | &gt;2,5m: 1</text>
+  <rect x="317.6" y="372.0" width="26" height="130.0" fill="#0284c7" rx="3"/>
+  <text x="330.6" y="367.0" text-anchor="middle" font-size="9.5" font-weight="700" fill="#1e293b">1,15</text>
+  <rect x="348.6" y="304.8" width="26" height="197.2" fill="#4f46e5" rx="3"/>
+  <text x="361.6" y="299.8" text-anchor="middle" font-size="9.5" font-weight="700" fill="#1e293b">1,74</text>
+  <rect x="379.6" y="288.7" width="26" height="213.3" fill="#f59e0b" rx="3"/>
+  <text x="392.6" y="283.7" text-anchor="middle" font-size="9.5" font-weight="700" fill="#1e293b">1,88</text>
+  <text x="361.6" y="521" text-anchor="middle" font-size="11" font-weight="700" fill="#0f172a">Medan</text>
+  <text x="361.6" y="536" text-anchor="middle" font-size="11" font-weight="600" fill="#334155">Selatan</text>
+  <text x="361.6" y="551" text-anchor="middle" font-size="9.8" fill="#64748b">n=15 | &gt;2,5m: 0</text>
+  <rect x="427.9" y="357.2" width="26" height="144.8" fill="#0284c7" rx="3"/>
+  <text x="440.9" y="352.2" text-anchor="middle" font-size="9.5" font-weight="700" fill="#1e293b">1,28</text>
+  <rect x="458.9" y="282.2" width="26" height="219.8" fill="#4f46e5" rx="3"/>
+  <text x="471.9" y="277.2" text-anchor="middle" font-size="9.5" font-weight="700" fill="#1e293b">1,94</text>
+  <rect x="489.9" y="287.1" width="26" height="214.9" fill="#f59e0b" rx="3"/>
+  <text x="502.9" y="282.1" text-anchor="middle" font-size="9.5" font-weight="700" fill="#1e293b">1,90</text>
+  <text x="471.9" y="521" text-anchor="middle" font-size="11" font-weight="700" fill="#0f172a">Medan</text>
+  <text x="471.9" y="536" text-anchor="middle" font-size="11" font-weight="600" fill="#334155">Timur-Barat</text>
+  <text x="471.9" y="551" text-anchor="middle" font-size="9.8" fill="#64748b">n=15 | &gt;2,5m: 0</text>
+  <line x1="86" y1="218.7" x2="527" y2="218.7" stroke="#dc2626" stroke-width="2" stroke-dasharray="6 4"/>
+  <rect x="393" y="197.7" width="130" height="17" rx="3" fill="#fef2f2" stroke="#fca5a5" stroke-width="0.8"/>
+  <text x="458" y="209.7" text-anchor="middle" font-size="9.8" font-weight="700" fill="#b91c1c">Ambang CE90 = 2,50 m</text>
+  <rect x="564" y="86" width="444" height="496" rx="10" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.1"/>
+  <text x="582" y="114" font-size="14" font-weight="700" fill="#0f172a">B. Skor Audit Kualitas Berbobot (7 Dimensi)</text>
+  <text x="582" y="133" font-size="11" fill="#475569">Skor per dimensi (0&#8211;100) beserta bobot dan kontribusi terbobot</text>
+  <text x="702" y="171" text-anchor="end" font-size="11.5" font-weight="700" fill="#0f172a">Akurasi</text>
+  <text x="702" y="185" text-anchor="end" font-size="10" fill="#64748b">Bobot 25%</text>
+  <rect x="712" y="160" width="216" height="24" rx="5" fill="#e2e8f0"/>
+  <rect x="712" y="160" width="196.2" height="24" rx="5" fill="#0284c7"/>
+  <text x="936" y="171" font-size="11.5" font-weight="700" fill="#0f172a">90,84</text>
+  <text x="936" y="184" font-size="9.6" fill="#475569">(+22,71)</text>
+  <text x="702" y="217" text-anchor="end" font-size="11.5" font-weight="700" fill="#0f172a">Kelengkapan</text>
+  <text x="702" y="231" text-anchor="end" font-size="10" fill="#64748b">Bobot 20%</text>
+  <rect x="712" y="206" width="216" height="24" rx="5" fill="#e2e8f0"/>
+  <rect x="712" y="206" width="216.0" height="24" rx="5" fill="#059669"/>
+  <text x="936" y="217" font-size="11.5" font-weight="700" fill="#0f172a">100,00</text>
+  <text x="936" y="230" font-size="9.6" fill="#475569">(+20,00)</text>
+  <text x="702" y="263" text-anchor="end" font-size="11.5" font-weight="700" fill="#0f172a">Konsistensi</text>
+  <text x="702" y="277" text-anchor="end" font-size="10" fill="#64748b">Bobot 15%</text>
+  <rect x="712" y="252" width="216" height="24" rx="5" fill="#e2e8f0"/>
+  <rect x="712" y="252" width="216.0" height="24" rx="5" fill="#0d9488"/>
+  <text x="936" y="263" font-size="11.5" font-weight="700" fill="#0f172a">100,00</text>
+  <text x="936" y="276" font-size="9.6" fill="#475569">(+15,00)</text>
+  <text x="702" y="309" text-anchor="end" font-size="11.5" font-weight="700" fill="#0f172a">Validitas</text>
+  <text x="702" y="323" text-anchor="end" font-size="10" fill="#64748b">Bobot 15%</text>
+  <rect x="712" y="298" width="216" height="24" rx="5" fill="#e2e8f0"/>
+  <rect x="712" y="298" width="216.0" height="24" rx="5" fill="#16a34a"/>
+  <text x="936" y="309" font-size="11.5" font-weight="700" fill="#0f172a">100,00</text>
+  <text x="936" y="322" font-size="9.6" fill="#475569">(+15,00)</text>
+  <text x="702" y="355" text-anchor="end" font-size="11.5" font-weight="700" fill="#0f172a">Presisi</text>
+  <text x="702" y="369" text-anchor="end" font-size="10" fill="#64748b">Bobot 10%</text>
+  <rect x="712" y="344" width="216" height="24" rx="5" fill="#e2e8f0"/>
+  <rect x="712" y="344" width="201.3" height="24" rx="5" fill="#4f46e5"/>
+  <text x="936" y="355" font-size="11.5" font-weight="700" fill="#0f172a">93,19</text>
+  <text x="936" y="368" font-size="9.6" fill="#475569">(+9,32)</text>
+  <text x="702" y="401" text-anchor="end" font-size="11.5" font-weight="700" fill="#0f172a">Ketepatan Waktu</text>
+  <text x="702" y="415" text-anchor="end" font-size="10" fill="#64748b">Bobot 10%</text>
+  <rect x="712" y="390" width="216" height="24" rx="5" fill="#e2e8f0"/>
+  <rect x="712" y="390" width="216.0" height="24" rx="5" fill="#0891b2"/>
+  <text x="936" y="401" font-size="11.5" font-weight="700" fill="#0f172a">100,00</text>
+  <text x="936" y="414" font-size="9.6" fill="#475569">(+10,00)</text>
+  <text x="702" y="447" text-anchor="end" font-size="11.5" font-weight="700" fill="#0f172a">Keunikan</text>
+  <text x="702" y="461" text-anchor="end" font-size="10" fill="#64748b">Bobot 5%</text>
+  <rect x="712" y="436" width="216" height="24" rx="5" fill="#e2e8f0"/>
+  <rect x="712" y="436" width="216.0" height="24" rx="5" fill="#2563eb"/>
+  <text x="936" y="447" font-size="11.5" font-weight="700" fill="#0f172a">100,00</text>
+  <text x="936" y="460" font-size="9.6" fill="#475569">(+5,00)</text>
+  <rect x="582" y="488" width="408" height="74" rx="8" fill="#065f46"/>
+  <text x="598" y="513" font-size="11.5" font-weight="600" fill="#a7f3d0">TOTAL SKOR AUDIT BERBOBOT (7 DIMENSI)</text>
+  <text x="598" y="543" font-size="25" font-weight="800" fill="#ffffff">97,03 / 100</text>
+  <rect x="840" y="506" width="134" height="38" rx="6" fill="#10b981"/>
+  <text x="907" y="523" text-anchor="middle" font-size="13" font-weight="800" fill="#022c22">SANGAT BAIK</text>
+  <text x="907" y="537" text-anchor="middle" font-size="9.2" font-weight="600" fill="#ecfdf5">Layak Dipublikasikan</text>
+  <text x="32" y="606" font-size="10.5" fill="#64748b">Sumber: scripts/evaluasi_kualitas.py &amp; data/ringkasan_qa.json — Proyek SIG Web Kota Medan (2026)</text>
+</svg>

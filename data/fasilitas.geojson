@@ -1,0 +1,798 @@
+{
+  "type": "FeatureCollection",
+  "name": "fasilitas_pendidikan_kota_medan_2026",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.6563,
+          3.5617
+        ]
+      },
+      "properties": {
+        "id": "EDU-001",
+        "nama": "Universitas Sumatera Utara (USU)",
+        "kategori": "Pendidikan",
+        "jenjang": "Perguruan Tinggi",
+        "jumlah_murid": 42850,
+        "kecamatan": "Medan Baru",
+        "akreditasi": "A",
+        "alamat": "Jl. Dr. T. Mansur No. 9, Padang Bulan, Kec. Medan Baru, Kota Medan",
+        "sumber": "Dapodik Kemendikbudristek & Survei OSM Medan (2026)",
+        "tahun_data": 2026
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.7121,
+          3.6062
+        ]
+      },
+      "properties": {
+        "id": "EDU-002",
+        "nama": "Universitas Negeri Medan (UNIMED)",
+        "kategori": "Pendidikan",
+        "jenjang": "Perguruan Tinggi",
+        "jumlah_murid": 29400,
+        "kecamatan": "Medan Tembung",
+        "akreditasi": "A",
+        "alamat": "Jl. Willem Iskandar Pasar V, Koridor Medan Tembung, Kota Medan",
+        "sumber": "Dapodik Kemendikbudristek & Survei OSM Medan (2026)",
+        "tahun_data": 2026
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.6802,
+          3.6019
+        ]
+      },
+      "properties": {
+        "id": "EDU-003",
+        "nama": "Universitas Islam Negeri Sumatera Utara (UINSU) Kampus I",
+        "kategori": "Pendidikan",
+        "jenjang": "Perguruan Tinggi",
+        "jumlah_murid": 18650,
+        "kecamatan": "Medan Timur",
+        "akreditasi": "A",
+        "alamat": "Jl. IAIN No. 1, Gaharu, Kec. Medan Timur, Kota Medan",
+        "sumber": "Dapodik Kemendikbudristek & Survei OSM Medan (2026)",
+        "tahun_data": 2026
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.6228,
+          3.5435
+        ]
+      },
+      "properties": {
+        "id": "EDU-004",
+        "nama": "Universitas Katolik Santo Thomas Medan",
+        "kategori": "Pendidikan",
+        "jenjang": "Perguruan Tinggi",
+        "jumlah_murid": 6840,
+        "kecamatan": "Medan Selayang",
+        "akreditasi": "B",
+        "alamat": "Jl. Setia Budi No. 479F, Tanjung Sari, Kec. Medan Selayang, Kota Medan",
+        "sumber": "Dapodik Kemendikbudristek & Survei OSM Medan (2026)",
+        "tahun_data": 2026
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.6696,
+          3.5814
+        ]
+      },
+      "properties": {
+        "id": "EDU-005",
+        "nama": "SMA Negeri 1 Medan",
+        "kategori": "Pendidikan",
+        "jenjang": "SMA",
+        "jumlah_murid": 1420,
+        "kecamatan": "Medan Polonia",
+        "akreditasi": "A",
+        "alamat": "Jl. Teuku Cik Ditiro No. 1, Madras Hulu, Kec. Medan Polonia, Kota Medan",
+        "sumber": "Dapodik Kemendikbudristek & Survei OSM Medan (2026)",
+        "tahun_data": 2026
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.6822,
+          3.5463
+        ]
+      },
+      "properties": {
+        "id": "EDU-006",
+        "nama": "SMA Negeri 2 Medan",
+        "kategori": "Pendidikan",
+        "jenjang": "SMA",
+        "jumlah_murid": 1360,
+        "kecamatan": "Medan Polonia",
+        "akreditasi": "A",
+        "alamat": "Jl. Karang Sari No. 435, Sari Rejo, Kec. Medan Polonia, Kota Medan",
+        "sumber": "Dapodik Kemendikbudristek & Survei OSM Medan (2026)",
+        "tahun_data": 2026
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.6721,
+          3.621
+        ]
+      },
+      "properties": {
+        "id": "EDU-007",
+        "nama": "SMA Negeri 3 Medan",
+        "kategori": "Pendidikan",
+        "jenjang": "SMA",
+        "jumlah_murid": 1295,
+        "kecamatan": "Medan Barat",
+        "akreditasi": "A",
+        "alamat": "Jl. Budi Kemasyarakatan No. 3, Pulo Brayan Kota, Kec. Medan Barat, Kota Medan",
+        "sumber": "Dapodik Kemendikbudristek & Survei OSM Medan (2026)",
+        "tahun_data": 2026
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.6553,
+          3.5968
+        ]
+      },
+      "properties": {
+        "id": "EDU-008",
+        "nama": "SMA Negeri 4 Medan",
+        "kategori": "Pendidikan",
+        "jenjang": "SMA",
+        "jumlah_murid": 1310,
+        "kecamatan": "Medan Petisah",
+        "akreditasi": "A",
+        "alamat": "Jl. Gelas No. 12, Sei Putih Tengah, Kec. Medan Petisah, Kota Medan",
+        "sumber": "Dapodik Kemendikbudristek & Survei OSM Medan (2026)",
+        "tahun_data": 2026
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.6981,
+          3.5892
+        ]
+      },
+      "properties": {
+        "id": "EDU-009",
+        "nama": "SMA Negeri 8 Medan",
+        "kategori": "Pendidikan",
+        "jenjang": "SMA",
+        "jumlah_murid": 1140,
+        "kecamatan": "Medan Area",
+        "akreditasi": "A",
+        "alamat": "Jl. Sampali No. 23, Pandau Hulu II, Kec. Medan Area, Kota Medan",
+        "sumber": "Dapodik Kemendikbudristek & Survei OSM Medan (2026)",
+        "tahun_data": 2026
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.641,
+          3.6123
+        ]
+      },
+      "properties": {
+        "id": "EDU-010",
+        "nama": "SMA Negeri 12 Medan",
+        "kategori": "Pendidikan",
+        "jenjang": "SMA",
+        "jumlah_murid": 1085,
+        "kecamatan": "Medan Helvetia",
+        "akreditasi": "A",
+        "alamat": "Jl. Cempaka No. 75, Helvetia Tengah, Kec. Medan Helvetia, Kota Medan",
+        "sumber": "Dapodik Kemendikbudristek & Survei OSM Medan (2026)",
+        "tahun_data": 2026
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.6827,
+          3.5296
+        ]
+      },
+      "properties": {
+        "id": "EDU-011",
+        "nama": "SMA Negeri 13 Medan",
+        "kategori": "Pendidikan",
+        "jenjang": "SMA",
+        "jumlah_murid": 1175,
+        "kecamatan": "Medan Johor",
+        "akreditasi": "A",
+        "alamat": "Jl. Brigjen Zein Hamid Km. 7, Titi Kuning, Kec. Medan Johor, Kota Medan",
+        "sumber": "Dapodik Kemendikbudristek & Survei OSM Medan (2026)",
+        "tahun_data": 2026
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.7176,
+          3.5614
+        ]
+      },
+      "properties": {
+        "id": "EDU-012",
+        "nama": "SMA Negeri 14 Medan",
+        "kategori": "Pendidikan",
+        "jenjang": "SMA",
+        "jumlah_murid": 1040,
+        "kecamatan": "Medan Denai",
+        "akreditasi": "A",
+        "alamat": "Jl. Pelajar Timur Ujung Gg. Darmo, Binjai, Kec. Medan Denai, Kota Medan",
+        "sumber": "Dapodik Kemendikbudristek & Survei OSM Medan (2026)",
+        "tahun_data": 2026
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.6655,
+          3.674
+        ]
+      },
+      "properties": {
+        "id": "EDU-013",
+        "nama": "SMA Negeri 16 Medan",
+        "kategori": "Pendidikan",
+        "jenjang": "SMA",
+        "jumlah_murid": 980,
+        "kecamatan": "Medan Marelan",
+        "akreditasi": "A",
+        "alamat": "Jl. Kapten Rahmad Buddin, Terjun, Kec. Medan Marelan, Kota Medan",
+        "sumber": "Dapodik Kemendikbudristek & Survei OSM Medan (2026)",
+        "tahun_data": 2026
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.6161,
+          3.5083
+        ]
+      },
+      "properties": {
+        "id": "EDU-014",
+        "nama": "SMA Negeri 17 Medan",
+        "kategori": "Pendidikan",
+        "jenjang": "SMA",
+        "jumlah_murid": 945,
+        "kecamatan": "Medan Tuntungan",
+        "akreditasi": "A",
+        "alamat": "Jl. Letjen Jamin Ginting Km. 13,5, Lau Cih, Kec. Medan Tuntungan, Kota Medan",
+        "sumber": "Dapodik Kemendikbudristek & Survei OSM Medan (2026)",
+        "tahun_data": 2026
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.7054,
+          3.7743
+        ]
+      },
+      "properties": {
+        "id": "EDU-015",
+        "nama": "SMA Negeri 20 Medan",
+        "kategori": "Pendidikan",
+        "jenjang": "SMA",
+        "jumlah_murid": 890,
+        "kecamatan": "Medan Belawan",
+        "akreditasi": "B",
+        "alamat": "Jl. Besar Bagan Deli, Bagan Deli, Kec. Medan Belawan, Kota Medan",
+        "sumber": "Dapodik Kemendikbudristek & Survei OSM Medan (2026)",
+        "tahun_data": 2026
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.689,
+          3.5874
+        ]
+      },
+      "properties": {
+        "id": "EDU-016",
+        "nama": "SMK Negeri 1 Medan",
+        "kategori": "Pendidikan",
+        "jenjang": "SMK",
+        "jumlah_murid": 1260,
+        "kecamatan": "Medan Kota",
+        "akreditasi": "A",
+        "alamat": "Jl. Sindoro No. 1, Pusat Pasar, Kec. Medan Kota, Kota Medan",
+        "sumber": "Dapodik Kemendikbudristek & Survei OSM Medan (2026)",
+        "tahun_data": 2026
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.6914,
+          3.5502
+        ]
+      },
+      "properties": {
+        "id": "EDU-017",
+        "nama": "SMK Negeri 2 Medan",
+        "kategori": "Pendidikan",
+        "jenjang": "SMK",
+        "jumlah_murid": 1850,
+        "kecamatan": "Medan Amplas",
+        "akreditasi": "A",
+        "alamat": "Jl. STM No. 12A, Sitirejo II, Kec. Medan Amplas, Kota Medan",
+        "sumber": "Dapodik Kemendikbudristek & Survei OSM Medan (2026)",
+        "tahun_data": 2026
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.6942,
+          3.6048
+        ]
+      },
+      "properties": {
+        "id": "EDU-018",
+        "nama": "SMK Negeri 5 Medan",
+        "kategori": "Pendidikan",
+        "jenjang": "SMK",
+        "jumlah_murid": 1410,
+        "kecamatan": "Medan Perjuangan",
+        "akreditasi": "A",
+        "alamat": "Jl. Timor No. 36B, Sei Kera Hilir I, Kec. Medan Perjuangan, Kota Medan",
+        "sumber": "Dapodik Kemendikbudristek & Survei OSM Medan (2026)",
+        "tahun_data": 2026
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.6213,
+          3.5894
+        ]
+      },
+      "properties": {
+        "id": "EDU-019",
+        "nama": "SMK Negeri 9 Medan",
+        "kategori": "Pendidikan",
+        "jenjang": "SMK",
+        "jumlah_murid": 1520,
+        "kecamatan": "Medan Sunggal",
+        "akreditasi": "A",
+        "alamat": "Jl. Patriot No. 20A, Lalang, Kec. Medan Sunggal, Kota Medan",
+        "sumber": "Dapodik Kemendikbudristek & Survei OSM Medan (2026)",
+        "tahun_data": 2026
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.6688,
+          3.6615
+        ]
+      },
+      "properties": {
+        "id": "EDU-020",
+        "nama": "SMK Negeri 13 Medan",
+        "kategori": "Pendidikan",
+        "jenjang": "SMK",
+        "jumlah_murid": 1120,
+        "kecamatan": "Medan Deli",
+        "akreditasi": "B",
+        "alamat": "Jl. Marelan Pasar II Barat, Mabar Hilir, Kec. Medan Deli, Kota Medan",
+        "sumber": "Dapodik Kemendikbudristek & Survei OSM Medan (2026)",
+        "tahun_data": 2026
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.6262,
+          3.5518
+        ]
+      },
+      "properties": {
+        "id": "EDU-021",
+        "nama": "UPT SMP Negeri 1 Medan",
+        "kategori": "Pendidikan",
+        "jenjang": "SMP",
+        "jumlah_murid": 1065,
+        "kecamatan": "Medan Selayang",
+        "akreditasi": "A",
+        "alamat": "Jl. Bunga Asoka No. 6, Asam Kumbang, Kec. Medan Selayang, Kota Medan",
+        "sumber": "Dapodik Kemendikbudristek & Survei OSM Medan (2026)",
+        "tahun_data": 2026
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.6803,
+          3.7149
+        ]
+      },
+      "properties": {
+        "id": "EDU-022",
+        "nama": "UPT SMP Negeri 5 Medan",
+        "kategori": "Pendidikan",
+        "jenjang": "SMP",
+        "jumlah_murid": 920,
+        "kecamatan": "Medan Labuhan",
+        "akreditasi": "A",
+        "alamat": "Jl. Stasiun Desa Besar, Martubung, Kec. Medan Labuhan, Kota Medan",
+        "sumber": "Dapodik Kemendikbudristek & Survei OSM Medan (2026)",
+        "tahun_data": 2026
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.6615,
+          3.5668
+        ]
+      },
+      "properties": {
+        "id": "EDU-023",
+        "nama": "UPT SMP Negeri 10 Medan",
+        "kategori": "Pendidikan",
+        "jenjang": "SMP",
+        "jumlah_murid": 975,
+        "kecamatan": "Medan Baru",
+        "akreditasi": "A",
+        "alamat": "Jl. Letjen Jamin Ginting Km. 4,5, Padang Bulan, Kec. Medan Baru, Kota Medan",
+        "sumber": "Dapodik Kemendikbudristek & Survei OSM Medan (2026)",
+        "tahun_data": 2026
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.6897,
+          3.5899
+        ]
+      },
+      "properties": {
+        "id": "EDU-024",
+        "nama": "UPT SMP Negeri 12 Medan",
+        "kategori": "Pendidikan",
+        "jenjang": "SMP",
+        "jumlah_murid": 885,
+        "kecamatan": "Medan Kota",
+        "akreditasi": "A",
+        "alamat": "Jl. M.H. Thamrin No. 52, Pusat Pasar, Kec. Medan Kota, Kota Medan",
+        "sumber": "Dapodik Kemendikbudristek & Survei OSM Medan (2026)",
+        "tahun_data": 2026
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.7129,
+          3.6105
+        ]
+      },
+      "properties": {
+        "id": "EDU-025",
+        "nama": "UPT SMP Negeri 27 Medan",
+        "kategori": "Pendidikan",
+        "jenjang": "SMP",
+        "jumlah_murid": 940,
+        "kecamatan": "Medan Tembung",
+        "akreditasi": "A",
+        "alamat": "Jl. Pancing Pasar IV No. 2, Bandar Selamat, Kec. Medan Tembung, Kota Medan",
+        "sumber": "Dapodik Kemendikbudristek & Survei OSM Medan (2026)",
+        "tahun_data": 2026
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.6733,
+          3.616
+        ]
+      },
+      "properties": {
+        "id": "EDU-026",
+        "nama": "UPT SD Negeri 060873 Medan Timur",
+        "kategori": "Pendidikan",
+        "jenjang": "SD",
+        "jumlah_murid": 485,
+        "kecamatan": "Medan Timur",
+        "akreditasi": "A",
+        "alamat": "Jl. Gunung Krakatau No. 105, Pulo Brayan Bengkel, Kec. Medan Timur, Kota Medan",
+        "sumber": "Dapodik Kemendikbudristek & Survei OSM Medan (2026)",
+        "tahun_data": 2026
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.6812,
+          3.5718
+        ]
+      },
+      "properties": {
+        "id": "EDU-027",
+        "nama": "UPT SD Negeri 060812 Medan Maimun",
+        "kategori": "Pendidikan",
+        "jenjang": "SD",
+        "jumlah_murid": 430,
+        "kecamatan": "Medan Maimun",
+        "akreditasi": "A",
+        "alamat": "Jl. Brigjen Katamso Gg. Sekolah No. 14, Aur, Kec. Medan Maimun, Kota Medan",
+        "sumber": "Dapodik Kemendikbudristek & Survei OSM Medan (2026)",
+        "tahun_data": 2026
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.6714,
+          3.5382
+        ]
+      },
+      "properties": {
+        "id": "EDU-028",
+        "nama": "UPT SD Negeri 060934 Medan Johor",
+        "kategori": "Pendidikan",
+        "jenjang": "SD",
+        "jumlah_murid": 510,
+        "kecamatan": "Medan Johor",
+        "akreditasi": "A",
+        "alamat": "Jl. Karya Jaya No. 64, Pangkalan Masyhur, Kec. Medan Johor, Kota Medan",
+        "sumber": "Dapodik Kemendikbudristek & Survei OSM Medan (2026)",
+        "tahun_data": 2026
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.6745,
+          3.6538
+        ]
+      },
+      "properties": {
+        "id": "EDU-029",
+        "nama": "UPT SD Negeri 064023 Medan Deli",
+        "kategori": "Pendidikan",
+        "jenjang": "SD",
+        "jumlah_murid": 465,
+        "kecamatan": "Medan Deli",
+        "akreditasi": "B",
+        "alamat": "Jl. Rumah Potong Hewan No. 28, Mabar, Kec. Medan Deli, Kota Medan",
+        "sumber": "Dapodik Kemendikbudristek & Survei OSM Medan (2026)",
+        "tahun_data": 2026
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.7112,
+          3.5685
+        ]
+      },
+      "properties": {
+        "id": "EDU-030",
+        "nama": "UPT SD Negeri 060925 Medan Denai",
+        "kategori": "Pendidikan",
+        "jenjang": "SD",
+        "jumlah_murid": 495,
+        "kecamatan": "Medan Denai",
+        "akreditasi": "B",
+        "alamat": "Jl. Menteng VII No. 82, Medan Tenggara, Kec. Medan Denai, Kota Medan",
+        "sumber": "Dapodik Kemendikbudristek & Survei OSM Medan (2026)",
+        "tahun_data": 2026
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.683,
+          3.5755
+        ]
+      },
+      "properties": {
+        "id": "EDU-031",
+        "nama": "Perpustakaan Daerah Provinsi Sumatera Utara",
+        "kategori": "Fasilitas Publik",
+        "jenjang": "Perpustakaan",
+        "jumlah_murid": 8450,
+        "kecamatan": "Medan Maimun",
+        "akreditasi": "Terverifikasi",
+        "alamat": "Jl. Brigjen Katamso No. 45K, Sei Mati, Kec. Medan Maimun, Kota Medan",
+        "sumber": "Dapodik Kemendikbudristek & Survei OSM Medan (2026)",
+        "tahun_data": 2026
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.6652,
+          3.575
+        ]
+      },
+      "properties": {
+        "id": "EDU-032",
+        "nama": "Perpustakaan Kota Medan",
+        "kategori": "Fasilitas Publik",
+        "jenjang": "Perpustakaan",
+        "jumlah_murid": 5320,
+        "kecamatan": "Medan Petisah",
+        "akreditasi": "Terverifikasi",
+        "alamat": "Jl. Iskandar Muda No. 270, Petisah Tengah, Kec. Medan Petisah, Kota Medan",
+        "sumber": "Dapodik Kemendikbudristek & Survei OSM Medan (2026)",
+        "tahun_data": 2026
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.6742,
+          3.5365
+        ]
+      },
+      "properties": {
+        "id": "EDU-033",
+        "nama": "Taman Baca Masyarakat Medan Johor",
+        "kategori": "Fasilitas Publik",
+        "jenjang": "Perpustakaan",
+        "jumlah_murid": 1480,
+        "kecamatan": "Medan Johor",
+        "akreditasi": "Terverifikasi",
+        "alamat": "Jl. Karya Wisata No. 18, Gedung Johor, Kec. Medan Johor, Kota Medan",
+        "sumber": "Dapodik Kemendikbudristek & Survei OSM Medan (2026)",
+        "tahun_data": 2026
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.6845,
+          3.7695
+        ]
+      },
+      "properties": {
+        "id": "EDU-034",
+        "nama": "Taman Baca Masyarakat Medan Belawan",
+        "kategori": "Fasilitas Publik",
+        "jenjang": "Perpustakaan",
+        "jumlah_murid": 1120,
+        "kecamatan": "Medan Belawan",
+        "akreditasi": "Terverifikasi",
+        "alamat": "Jl. Sumatera No. 24, Belawan I, Kec. Medan Belawan, Kota Medan",
+        "sumber": "Dapodik Kemendikbudristek & Survei OSM Medan (2026)",
+        "tahun_data": 2026
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.6578,
+          3.6885
+        ]
+      },
+      "properties": {
+        "id": "EDU-035",
+        "nama": "Taman Baca Masyarakat Medan Marelan",
+        "kategori": "Fasilitas Publik",
+        "jenjang": "Perpustakaan",
+        "jumlah_murid": 1340,
+        "kecamatan": "Medan Marelan",
+        "akreditasi": "Terverifikasi",
+        "alamat": "Jl. Marelan Raya Pasar II No. 41, Rengas Pulau, Kec. Medan Marelan, Kota Medan",
+        "sumber": "Dapodik Kemendikbudristek & Survei OSM Medan (2026)",
+        "tahun_data": 2026
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.7045,
+          3.5418
+        ]
+      },
+      "properties": {
+        "id": "EDU-036",
+        "nama": "Taman Baca Masyarakat Medan Amplas",
+        "kategori": "Fasilitas Publik",
+        "jenjang": "Perpustakaan",
+        "jumlah_murid": 1260,
+        "kecamatan": "Medan Amplas",
+        "akreditasi": "Terverifikasi",
+        "alamat": "Jl. Sisingamangaraja Km. 9,5 No. 14, Harjosari II, Kec. Medan Amplas, Kota Medan",
+        "sumber": "Dapodik Kemendikbudristek & Survei OSM Medan (2026)",
+        "tahun_data": 2026
+      }
+    }
+  ]
+}

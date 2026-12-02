@@ -1,0 +1,454 @@
+{
+  "metadata": {
+    "nama_proyek": "Pemetaan Persebaran Fasilitas Pendidikan Kota Medan (Tahap 1 & Tahap 2)",
+    "wilayah": "Kota Medan, Sumatera Utara",
+    "penyusun": "M. Fikri Ramadhan Sembiring (NIM 241712027)",
+    "skala_target": "1:5.000",
+    "toleransi_ce90_m": 2.5,
+    "jumlah_fasilitas": 36,
+    "jumlah_titik_posisi": 60,
+    "jumlah_poligon_klasifikasi": 120,
+    "metode_sampling": "Stratified Random Sampling (4 Strata Wilayah Kota Medan)",
+    "sumber_ground_truth_posisi": "GPS Geodetik RTK & Citra Orthophoto Resolusi Tinggi 0,15 m",
+    "sumber_ground_truth_klasifikasi": "Survei Lapangan & Interpretasi Citra Resolusi Tinggi (2026)",
+    "tahun_evaluasi": 2026
+  },
+  "akurasi_posisi": {
+    "n": 60,
+    "skala_peta": "1:5.000",
+    "toleransi_ce90_m": 2.5,
+    "rmse_x_m": 0.935,
+    "rmse_y_m": 0.9205,
+    "rmse_2d_m": 1.3121,
+    "ce90_m": 1.9911,
+    "status_ce90": "Lulus",
+    "margin_toleransi_m": 0.5089,
+    "mean_dx_m": 0.0324,
+    "mean_dy_m": -0.0234,
+    "mean_2d_m": 0.04,
+    "sigma_x_m": 0.9344,
+    "sigma_y_m": 0.9202,
+    "sigma_2d_m": 1.3115,
+    "rasio_bias_x": 0.0347,
+    "rasio_bias_y": 0.0254,
+    "rasio_bias_2d": 0.0305,
+    "dominasi_error": "Error Acak",
+    "le90_x_m": 1.537,
+    "le90_y_m": 1.5137,
+    "non_sirkular": {
+      "sigma_mayor_m": 0.9344,
+      "sigma_minor_m": 0.9202,
+      "sumbu_mayor": "X (Timur-Barat)",
+      "rasio_sigma_mayor_minor": 1.0154,
+      "asumsi_sirkular_terpenuhi": true,
+      "elips_kesalahan_90": {
+        "faktor_elips": 2.146,
+        "semi_mayor_a_m": 2.0053,
+        "semi_minor_b_m": 1.9748
+      }
+    },
+    "ringkasan_residual": {
+      "min_error_2d_m": 0.0351,
+      "max_error_2d_m": 2.6138,
+      "mean_error_2d_m": 1.1879,
+      "median_error_2d_m": 1.156,
+      "titik_memenuhi_toleransi": 59,
+      "titik_melebihi_toleransi": 1,
+      "persentase_memenuhi_toleransi": 98.33
+    },
+    "komposisi_ground_truth": {
+      "GPS Geodetik RTK": 40,
+      "Citra Orthophoto Resolusi Tinggi 0.15m": 20
+    },
+    "per_strata": [
+      {
+        "strata": "Medan Pusat",
+        "n": 15,
+        "mean_dx_m": 0.3363,
+        "mean_dy_m": 0.0914,
+        "rmse_x_m": 0.7672,
+        "rmse_y_m": 0.8533,
+        "rmse_2d_m": 1.1475,
+        "ce90_m": 1.7413,
+        "max_error_2d_m": 1.7657,
+        "titik_melebihi_toleransi_2_5m": 0,
+        "status_ce90": "Lulus"
+      },
+      {
+        "strata": "Medan Utara",
+        "n": 15,
+        "mean_dx_m": 0.0237,
+        "mean_dy_m": -0.0081,
+        "rmse_x_m": 1.1906,
+        "rmse_y_m": 1.0973,
+        "rmse_2d_m": 1.6191,
+        "ce90_m": 2.457,
+        "max_error_2d_m": 2.6138,
+        "titik_melebihi_toleransi_2_5m": 1,
+        "status_ce90": "Lulus"
+      },
+      {
+        "strata": "Medan Selatan",
+        "n": 15,
+        "mean_dx_m": -0.1948,
+        "mean_dy_m": -0.2838,
+        "rmse_x_m": 0.6711,
+        "rmse_y_m": 0.93,
+        "rmse_2d_m": 1.1468,
+        "ce90_m": 1.7403,
+        "max_error_2d_m": 1.8819,
+        "titik_melebihi_toleransi_2_5m": 0,
+        "status_ce90": "Lulus"
+      },
+      {
+        "strata": "Medan Timur-Barat",
+        "n": 15,
+        "mean_dx_m": -0.0355,
+        "mean_dy_m": 0.1069,
+        "rmse_x_m": 1.02,
+        "rmse_y_m": 0.7697,
+        "rmse_2d_m": 1.2778,
+        "ce90_m": 1.9391,
+        "max_error_2d_m": 1.8963,
+        "titik_melebihi_toleransi_2_5m": 0,
+        "status_ce90": "Lulus"
+      }
+    ],
+    "top_5_residual_terbesar": [
+      {
+        "id_titik": "ICP-023",
+        "strata": "Medan Utara",
+        "kecamatan": "Medan Deli",
+        "dx_m": 1.9441,
+        "dy_m": 1.7471,
+        "error_2d_m": 2.6138,
+        "metode_ground_truth": "GPS Geodetik RTK"
+      },
+      {
+        "id_titik": "ICP-017",
+        "strata": "Medan Utara",
+        "kecamatan": "Medan Marelan",
+        "dx_m": -1.7996,
+        "dy_m": 1.7028,
+        "error_2d_m": 2.4776,
+        "metode_ground_truth": "GPS Geodetik RTK"
+      },
+      {
+        "id_titik": "ICP-016",
+        "strata": "Medan Utara",
+        "kecamatan": "Medan Belawan",
+        "dx_m": 1.7439,
+        "dy_m": -1.6476,
+        "error_2d_m": 2.3991,
+        "metode_ground_truth": "GPS Geodetik RTK"
+      },
+      {
+        "id_titik": "ICP-024",
+        "strata": "Medan Utara",
+        "kecamatan": "Medan Belawan",
+        "dx_m": 1.9328,
+        "dy_m": -0.1548,
+        "error_2d_m": 1.939,
+        "metode_ground_truth": "Citra Orthophoto Resolusi Tinggi 0.15m"
+      },
+      {
+        "id_titik": "ICP-060",
+        "strata": "Medan Timur-Barat",
+        "kecamatan": "Medan Denai",
+        "dx_m": 1.6999,
+        "dy_m": -0.8404,
+        "error_2d_m": 1.8963,
+        "metode_ground_truth": "Citra Orthophoto Resolusi Tinggi 0.15m"
+      }
+    ]
+  },
+  "akurasi_klasifikasi": {
+    "n_sampel": 120,
+    "kelas": [
+      "Kawasan Pendidikan",
+      "Permukiman Padat",
+      "Fasilitas Publik & RTH",
+      "Komersial & Infrastruktur"
+    ],
+    "matriks_konfusi": [
+      [
+        27,
+        2,
+        1,
+        0
+      ],
+      [
+        1,
+        32,
+        0,
+        2
+      ],
+      [
+        1,
+        1,
+        23,
+        0
+      ],
+      [
+        0,
+        2,
+        0,
+        28
+      ]
+    ],
+    "matriks_konfusi_berlabel": {
+      "Kawasan Pendidikan": {
+        "Kawasan Pendidikan": 27,
+        "Permukiman Padat": 2,
+        "Fasilitas Publik & RTH": 1,
+        "Komersial & Infrastruktur": 0
+      },
+      "Permukiman Padat": {
+        "Kawasan Pendidikan": 1,
+        "Permukiman Padat": 32,
+        "Fasilitas Publik & RTH": 0,
+        "Komersial & Infrastruktur": 2
+      },
+      "Fasilitas Publik & RTH": {
+        "Kawasan Pendidikan": 1,
+        "Permukiman Padat": 1,
+        "Fasilitas Publik & RTH": 23,
+        "Komersial & Infrastruktur": 0
+      },
+      "Komersial & Infrastruktur": {
+        "Kawasan Pendidikan": 0,
+        "Permukiman Padat": 2,
+        "Fasilitas Publik & RTH": 0,
+        "Komersial & Infrastruktur": 28
+      }
+    },
+    "total_baris_referensi": [
+      30,
+      35,
+      25,
+      30
+    ],
+    "total_kolom_klasifikasi": [
+      29,
+      37,
+      24,
+      30
+    ],
+    "total_benar": 110,
+    "total_salah": 10,
+    "overall_accuracy_prop": 0.9167,
+    "overall_accuracy_pct": 91.67,
+    "ambang_oa_pct": 85.0,
+    "status_oa": "Lulus",
+    "expected_agreement_pe": 0.2545,
+    "kappa": 0.8882,
+    "ambang_kappa": 0.8,
+    "status_kappa": "Lulus",
+    "kategori_kappa": "Almost Perfect",
+    "metrik_per_kelas": [
+      {
+        "kelas": "Kawasan Pendidikan",
+        "benar_diagonal": 27,
+        "total_referensi_R": 30,
+        "total_klasifikasi_C": 29,
+        "producers_accuracy_pct": 90.0,
+        "omission_error_pct": 10.0,
+        "users_accuracy_pct": 93.1,
+        "commission_error_pct": 6.9
+      },
+      {
+        "kelas": "Permukiman Padat",
+        "benar_diagonal": 32,
+        "total_referensi_R": 35,
+        "total_klasifikasi_C": 37,
+        "producers_accuracy_pct": 91.43,
+        "omission_error_pct": 8.57,
+        "users_accuracy_pct": 86.49,
+        "commission_error_pct": 13.51
+      },
+      {
+        "kelas": "Fasilitas Publik & RTH",
+        "benar_diagonal": 23,
+        "total_referensi_R": 25,
+        "total_klasifikasi_C": 24,
+        "producers_accuracy_pct": 92.0,
+        "omission_error_pct": 8.0,
+        "users_accuracy_pct": 95.83,
+        "commission_error_pct": 4.17
+      },
+      {
+        "kelas": "Komersial & Infrastruktur",
+        "benar_diagonal": 28,
+        "total_referensi_R": 30,
+        "total_klasifikasi_C": 30,
+        "producers_accuracy_pct": 93.33,
+        "omission_error_pct": 6.67,
+        "users_accuracy_pct": 93.33,
+        "commission_error_pct": 6.67
+      }
+    ],
+    "per_strata": [
+      {
+        "strata": "Medan Pusat",
+        "n": 30,
+        "benar": 28,
+        "salah": 2,
+        "oa_pct": 93.33
+      },
+      {
+        "strata": "Medan Utara",
+        "n": 30,
+        "benar": 27,
+        "salah": 3,
+        "oa_pct": 90.0
+      },
+      {
+        "strata": "Medan Selatan",
+        "n": 30,
+        "benar": 28,
+        "salah": 2,
+        "oa_pct": 93.33
+      },
+      {
+        "strata": "Medan Timur-Barat",
+        "n": 30,
+        "benar": 27,
+        "salah": 3,
+        "oa_pct": 90.0
+      }
+    ]
+  },
+  "kelengkapan_topologi": {
+    "jumlah_fitur_geojson": 36,
+    "atribut_wajib": [
+      "id",
+      "nama",
+      "kategori",
+      "jenjang",
+      "jumlah_murid",
+      "kecamatan",
+      "akreditasi",
+      "alamat",
+      "sumber",
+      "tahun_data"
+    ],
+    "total_sel_wajib": 360,
+    "sel_terisi": 360,
+    "completeness_pct": 100.0,
+    "ambang_completeness_pct": 95.0,
+    "status_completeness": "Lulus",
+    "fitur_valid": 36,
+    "validitas_pct": 100.0,
+    "pelanggaran_validitas": [],
+    "ketepatan_waktu": {
+      "tahun_target": 2026,
+      "fitur_tahun_terbaru": 36,
+      "persentase_mutakhir": 100.0
+    },
+    "duplikasi": {
+      "duplikat_id": 0,
+      "duplikat_nama": 0,
+      "duplikat_koordinat": 0,
+      "total_duplikasi": 0
+    },
+    "topologi_poligon": {
+      "jumlah_poligon": 120,
+      "sliver_error": 0,
+      "gap_error": 0,
+      "overlap_error": 0,
+      "total_error_topologi": 0
+    },
+    "total_error_topologi": 0,
+    "status_topologi": "Lulus",
+    "distribusi_kategori": {
+      "Pendidikan": 30,
+      "Fasilitas Publik": 6
+    },
+    "distribusi_jenjang": {
+      "Perguruan Tinggi": 4,
+      "SMA": 11,
+      "SMK": 5,
+      "SMP": 5,
+      "SD": 5,
+      "Perpustakaan": 6
+    }
+  },
+  "audit_7_dimensi": {
+    "dimensi": [
+      {
+        "nama": "Akurasi",
+        "bobot_pct": 25,
+        "skor": 90.84,
+        "ambang": "CE90 <= 2,50 m; OA >= 85%; Kappa >= 0,80",
+        "status": "Lulus",
+        "formula_dasar": "Rata-rata 3 komponen: Skor_CE90 (90 + 10*(1 - CE90/2,50) = 92.04), OA (91.67), dan Kappa*100 (88.82)",
+        "ringkasan": "CE90 = 1.9911 m, OA = 91.67%, Kappa = 0.8882 (Almost Perfect)",
+        "kontribusi_terbobot": 22.71
+      },
+      {
+        "nama": "Kelengkapan",
+        "bobot_pct": 20,
+        "skor": 100.0,
+        "ambang": ">= 95% atribut wajib terisi",
+        "status": "Lulus",
+        "formula_dasar": "Completeness ratio = (sel wajib terisi / total sel wajib) * 100%",
+        "ringkasan": "360/360 sel wajib terisi (100.00%)",
+        "kontribusi_terbobot": 20.0
+      },
+      {
+        "nama": "Konsistensi",
+        "bobot_pct": 15,
+        "skor": 100.0,
+        "ambang": "0 error topologi (sliver, gap, overlap)",
+        "status": "Lulus",
+        "formula_dasar": "100 * (1 - total_error_topologi / jumlah_poligon)",
+        "ringkasan": "0 sliver, 0 gap, 0 overlap pada 120 poligon uji",
+        "kontribusi_terbobot": 15.0
+      },
+      {
+        "nama": "Validitas",
+        "bobot_pct": 15,
+        "skor": 100.0,
+        "ambang": "100% format, domain & batas koordinat Kota Medan valid",
+        "status": "Lulus",
+        "formula_dasar": "(fitur memenuhi seluruh aturan format, domain & bbox / total fitur) * 100%",
+        "ringkasan": "36/36 fitur valid (100.00%)",
+        "kontribusi_terbobot": 15.0
+      },
+      {
+        "nama": "Presisi",
+        "bobot_pct": 10,
+        "skor": 93.19,
+        "ambang": "sigma_2D <= 1.65 m (batas CE90 2,50 m) & ketersebaran homogen",
+        "status": "Lulus",
+        "formula_dasar": "0,5 * Skor_Dispersi_Sigma (85 + 15*(1 - sigma_2D/1,6474) = 88.06) + 0,5 * Persen_Titik_<=2,5m (98.33%)",
+        "ringkasan": "sigma_2D = 1.3115 m (rasio sigma_mayor/minor = 1.0154), 59/60 titik <= 2,50 m",
+        "kontribusi_terbobot": 9.32
+      },
+      {
+        "nama": "Ketepatan Waktu",
+        "bobot_pct": 10,
+        "skor": 100.0,
+        "ambang": "Data tahun terbaru (2026)",
+        "status": "Lulus",
+        "formula_dasar": "(fitur dengan tahun_data == 2026 / total fitur) * 100%",
+        "ringkasan": "36/36 fitur bertahun 2026 (100.00%)",
+        "kontribusi_terbobot": 10.0
+      },
+      {
+        "nama": "Keunikan",
+        "bobot_pct": 5,
+        "skor": 100.0,
+        "ambang": "0 duplikasi ID, nama, atau koordinat",
+        "status": "Lulus",
+        "formula_dasar": "100 * (1 - total_duplikasi / total_fitur)",
+        "ringkasan": "0 duplikasi (ID: 0, Nama: 0, Koordinat: 0)",
+        "kontribusi_terbobot": 5.0
+      }
+    ],
+    "total_bobot_pct": 100,
+    "skor_total": 97.03,
+    "kategori": "Sangat Baik",
+    "rekomendasi_tindakan": "Layak dianalisis & dipublikasikan"
+  }
+}

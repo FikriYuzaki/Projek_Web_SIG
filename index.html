@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Peta Interaktif Persebaran Fasilitas Pendidikan Kota Medan mendukung SDG 4, SDG 9, dan SDG 11 dilengkapi visualisasi Evaluasi Kualitas Data Spasial Tahap 2.">
+  <title>SIG Web Fasilitas Pendidikan Kota Medan — SDG 4, 9 &amp; 11</title>
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%230f172a'/%3E%3Cpath d='M16 26s-7-6.2-7-11.5a7 7 0 1 1 14 0C23 19.8 16 26 16 26z' fill='none' stroke='%2322d3ee' stroke-width='2.4' stroke-linejoin='round'/%3E%3Ccircle cx='16' cy='14.5' r='2.6' fill='%2322d3ee'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" crossorigin="">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="topbar" role="banner">
+    <div class="topbar-brand">
+      <div class="brand-mark" aria-hidden="true">
+        <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M12 21s-6-5.3-6-10a6 6 0 1 1 12 0c0 4.7-6 10-6 10z"></path>
+          <circle cx="12" cy="11" r="2.2"></circle>
+        </svg>
+      </div>
+      <div class="brand-text">
+        <h1>SIG Web Fasilitas Pendidikan Kota Medan</h1>
+        <p class="subtitle">SDG 4, 9 &amp; 11 &bull; Evaluasi Kualitas Data Spasial</p>
+      </div>
+      <span id="featureCounter" class="counter-pill" aria-live="polite" title="Jumlah fasilitas yang ditampilkan">Memuat...</span>
+    </div>
+
+    <div class="topbar-controls" role="toolbar" aria-label="Kontrol peta dan filter fasilitas">
+      <div class="filter-group">
+        <label for="filterJenjang" class="sr-only">Filter Jenjang Fasilitas</label>
+        <select id="filterJenjang" class="control-input" aria-label="Filter berdasarkan jenjang pendidikan atau fasilitas">
+          <option value="">Semua Jenjang</option>
+          <option value="SD">SD</option>
+          <option value="SMP">SMP</option>
+          <option value="SMA">SMA</option>
+          <option value="SMK">SMK</option>
+          <option value="Perguruan Tinggi">Perguruan Tinggi</option>
+          <option value="Perpustakaan">Perpustakaan</option>
+        </select>
+
+        <label for="searchInput" class="sr-only">Cari fasilitas atau kecamatan</label>
+        <input
+          id="searchInput"
+          class="control-input search-input"
+          type="search"
+          placeholder="Cari nama / kecamatan..."
+          autocomplete="off"
+          aria-label="Cari nama fasilitas atau kecamatan"
+        >
+      </div>
+
+      <div class="action-group">
+        <button id="btnLocate" type="button" class="btn" aria-label="Tampilkan lokasi saya saat ini">
+          <svg class="btn-icon" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="3"></circle>
+            <path d="M12 2v3M12 19v3M2 12h3M19 12h3"></path>
+          </svg>
+          <span>Lokasi Saya</span>
+        </button>
+
+        <button id="btnMeasure" type="button" class="btn" aria-pressed="false" aria-label="Aktifkan mode ukur jarak garis">
+          <svg class="btn-icon" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M3 17l6-6 4 4 8-8"></path>
+            <circle cx="3" cy="17" r="1.5"></circle>
+            <circle cx="9" cy="11" r="1.5"></circle>
+            <circle cx="13" cy="15" r="1.5"></circle>
+            <circle cx="21" cy="7" r="1.5"></circle>
+          </svg>
+          <span>Ukur Jarak</span>
+        </button>
+
+        <button id="btnArea" type="button" class="btn" aria-pressed="false" aria-label="Aktifkan mode ukur luas poligon">
+          <svg class="btn-icon" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <polygon points="5 6 19 4 20 18 4 19 5 6"></polygon>
+          </svg>
+          <span>Ukur Luas</span>
+        </button>
+
+        <button id="btnQA" type="button" class="btn btn-accent" aria-expanded="false" aria-controls="qaPanel" aria-label="Buka atau tutup ringkasan evaluasi kualitas data">
+          <svg class="btn-icon" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M9 11l3 3L22 4"></path>
+            <path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"></path>
+          </svg>
+          <span>Ringkasan QA</span>
+        </button>
+
+        <button id="btnReset" type="button" class="btn btn-subtle" aria-label="Bersihkan hasil ukur, lokasi, dan reset filter">
+          <svg class="btn-icon" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M3 12a9 9 0 1 0 3-6.7L3 8"></path>
+            <path d="M3 3v5h5"></path>
+          </svg>
+          <span>Bersihkan</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main class="map-shell">
+    <div id="map" role="region" aria-label="Peta interaktif persebaran fasilitas pendidikan Kota Medan"></div>
+
+    <div id="statusBanner" class="status-banner" role="status" aria-live="polite">
+      Memuat data fasilitas pendidikan dan uji kualitas posisi Kota Medan...
+    </div>
+
+    <aside id="legendPanel" class="legend" aria-label="Legenda peta">
+      <div class="legend-header">
+        <span class="legend-title">Legenda Peta</span>
+        <button id="btnLegendToggle" type="button" class="legend-toggle" aria-expanded="true" aria-controls="legendBody" aria-label="Tampilkan atau sembunyikan legenda">
+          <span class="legend-toggle-text">Sembunyikan</span>
+          <svg class="legend-chevron" viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <polyline points="6 9 12 15 18 9"></polyline>
+          </svg>
+        </button>
+      </div>
+
+      <div id="legendBody" class="legend-body">
+        <div class="legend-section">
+          <div class="legend-subtitle">Sebaran Fasilitas</div>
+          <ul class="legend-list">
+            <li>
+              <span class="swatch swatch-edu" aria-hidden="true"></span>
+              <span>Fasilitas Pendidikan (SD–PT)</span>
+            </li>
+            <li>
+              <span class="swatch swatch-pub" aria-hidden="true"></span>
+              <span>Fasilitas Publik / Perpustakaan</span>
+            </li>
+          </ul>
+        </div>
+
+        <div class="legend-section">
+          <div class="legend-subtitle">Uji Akurasi Posisi (Tahap 2)</div>
+          <ul class="legend-list">
+            <li>
+              <span class="swatch swatch-err-low" aria-hidden="true"></span>
+              <span>Error Rendah (&le; 1,5 m)</span>
+            </li>
+            <li>
+              <span class="swatch swatch-err-mid" aria-hidden="true"></span>
+              <span>Error Sedang (1,5–2,5 m)</span>
+            </li>
+            <li>
+              <span class="swatch swatch-err-high" aria-hidden="true"></span>
+              <span>Error Tinggi (&gt; 2,5 m)</span>
+            </li>
+          </ul>
+        </div>
+
+        <p class="legend-source">
+          Sumber: Dapodik Kemendikbudristek, Survei OSM Medan (2026), &amp; Uji GPS RTK.
+        </p>
+      </div>
+    </aside>
+
+    <section id="qaPanel" class="qa-panel" role="dialog" aria-modal="false" aria-labelledby="qaPanelTitle" hidden>
+      <div class="qa-header">
+        <div>
+          <h2 id="qaPanelTitle">Evaluasi Kualitas Data Spasial (Tahap 2)</h2>
+          <p class="qa-subtitle">Ringkasan Uji Posisi, Klasifikasi, Topologi &amp; Audit 7 Dimensi</p>
+        </div>
+        <button id="btnCloseQA" type="button" class="qa-close" aria-label="Tutup panel ringkasan QA">
+          <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <line x1="18" y1="6" x2="6" y2="18"></line>
+            <line x1="6" y1="6" x2="18" y2="18"></line>
+          </svg>
+        </button>
+      </div>
+
+      <div id="qaContent" class="qa-body">
+        <p class="qa-loading">Memuat ringkasan hasil evaluasi kualitas data...</p>
+      </div>
+
+      <div class="qa-footer">
+        <div class="qa-credit">
+          <strong>M. Fikri Ramadhan Sembiring</strong> (NIM 241712027) &bull; Pengembangan SIG Web &mdash; Dr. Syahriol Sitorus, M.IT.
+        </div>
+        <a class="qa-report-link" href="docs/laporan-uji-kualitas.md" target="_blank" rel="noopener noreferrer">
+          Lihat Laporan Lengkap (docs/laporan-uji-kualitas.md)
+        </a>
+      </div>
+    </section>
+  </main>
+
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" crossorigin=""></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
